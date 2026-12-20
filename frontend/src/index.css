@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+body {
+  background-color: #0b1120;
+  color: #f1f5f9;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+@keyframes powerFlow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.animate-power-flow {
+  stroke-dasharray: 6 6;
+  animation: powerFlow 1.2s linear infinite;
+}
+
+.animate-power-flow-fast {
+  stroke-dasharray: 6 6;
+  animation: powerFlow 0.45s linear infinite;
+}
